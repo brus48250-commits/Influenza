@@ -1,0 +1,249 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#087f68">
+  <meta name="description" content="Respira Saludable: plataforma demostrativa de prevención y vigilancia comunitaria de la influenza.">
+  <title>Respira Saludable | Cuida tu salud respiratoria</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar" id="sidebar">
+      <a class="brand" href="#inicio" aria-label="Respira Saludable, inicio">
+        <span class="brand-mark">＋</span><span><strong>Respira</strong><small>Saludable</small></span>
+      </a>
+      <div class="side-label">MENÚ PRINCIPAL</div>
+      <nav class="side-nav" aria-label="Navegación principal">
+        <button class="nav-link active" data-view="inicio"><span>⌂</span> Inicio</button>
+        <button class="nav-link" data-view="mi-salud"><span>♡</span> Mi salud</button>
+        <button class="nav-link" data-view="sintomas"><span>✚</span> Registrar síntomas</button>
+        <button class="nav-link" data-view="vacunas"><span>◷</span> Vacunación</button>
+        <button class="nav-link" data-view="aprende"><span>▤</span> Centro educativo</button>
+        <button class="nav-link" data-view="alertas"><span>⚑</span> Alertas epidemiológicas</button>
+        <button class="nav-link" data-view="reportes"><span>▧</span> Mis reportes</button>
+        <button class="nav-link" data-view="centros"><span>⌖</span> Centros de salud</button>
+        <button class="nav-link" data-view="campanas"><span>📢</span> Campañas preventivas</button>
+        <button class="nav-link" data-view="comunidad"><span>👥</span> Comunidad</button>
+        <button class="nav-link" data-view="encuestas"><span>⭐</span> Encuestas y sugerencias</button>
+        <button class="nav-link" data-view="admin"><span>⚙</span> Administración</button>
+
+      </nav>
+      <div class="sidebar-bottom">
+        <div class="help-card"><span class="help-icon">♥</span><strong>Tu salud es primero</strong><p>Ante una emergencia, busca atención médica inmediata.</p></div>
+        <button class="nav-link" data-view="nosotros"><span>ⓘ</span> Sobre nosotros</button>
+        <button class="nav-link" data-view="privacidad"><span>▣</span> Privacidad</button>
+        <div class="sidebar-foot">PROYECTO DEMOSTRATIVO · 2026</div>
+      </div>
+    </aside>
+
+    <main class="main-area">
+      <header class="topbar">
+        <button class="mobile-menu" id="mobileMenu" aria-label="Abrir menú">☰</button>
+        <div class="breadcrumb"><span>Respira Saludable</span><b>/</b><strong id="pageName">Inicio</strong></div>
+        <div class="top-actions"><span class="demo-pill"><i></i> Modo demostración</span><button class="btn btn-outline btn-small" id="accountButton">Registrarme / Ingresar</button><button class="avatar" id="profileButton" title="Mi perfil">U</button></div>
+      </header>
+
+      <div class="content-wrap">
+        <section class="view active" id="view-inicio">
+          <div class="welcome-row"><div><p class="eyebrow">PREVENCIÓN Y VIGILANCIA COMUNITARIA</p><h1>Cuida tu salud.<br><span>Respira tranquilo.</span></h1><p class="lead">Información confiable y herramientas sencillas para cuidar tu salud respiratoria y la de tu familia.</p><div class="hero-actions"><button class="btn btn-primary" data-go="sintomas">Registrar mis síntomas <span>→</span></button><button class="btn btn-light" data-go="aprende">Conocer más</button></div></div><div class="hero-art"><div class="hero-circle"><div class="lungs">✣</div><span class="bubble bubble-one">♥</span><span class="bubble bubble-two">✚</span><span class="bubble bubble-three">✦</span></div><div class="hero-note"><span class="note-check">✓</span><span><b>Pequeñas acciones,</b><small>grandes cuidados</small></span></div></div></div>
+          <div class="notice"><span class="notice-icon">ⓘ</span><div><strong>Un espacio para orientarte</strong><p>El registro de síntomas ofrece orientación educativa. No confirma ni descarta enfermedades y no reemplaza la evaluación de un profesional de salud.</p></div></div>
+          <div class="section-heading"><div><p class="eyebrow">ACCESOS RÁPIDOS</p><h2>¿Qué necesitas hoy?</h2></div></div>
+          <div class="quick-grid">
+            <button class="quick-card" data-go="sintomas"><span class="quick-icon mint">✚</span><b>Registrar síntomas</b><small>Registra cómo te sientes</small><span class="card-arrow">↗</span></button>
+            <button class="quick-card" data-go="vacunas"><span class="quick-icon blue">◷</span><b>Mis vacunas</b><small>Organiza tus registros</small><span class="card-arrow">↗</span></button>
+            <button class="quick-card" data-go="alertas"><span class="quick-icon peach">⚑</span><b>Alertas de salud</b><small>Consulta avisos informativos</small><span class="card-arrow">↗</span></button>
+            <button class="quick-card" data-go="aprende"><span class="quick-icon lilac">▤</span><b>Aprende y previene</b><small>Consejos para cuidarte</small><span class="card-arrow">↗</span></button>
+          </div>
+          <div class="section-heading"><div><p class="eyebrow">INFORMACIÓN DESTACADA</p><h2>Cuida tu salud respiratoria</h2></div><button class="text-button" data-go="aprende">Ver recursos →</button></div>
+          <div class="feature-grid"><article class="feature-card feature-green"><span class="feature-tag">PREVENCIÓN</span><h3>La prevención empieza contigo</h3><p>Ventila los espacios, lávate las manos y cubre tu boca al toser o estornudar.</p><button data-go="aprende" class="feature-link">Conocer recomendaciones →</button></article><article class="feature-card feature-blue"><span class="feature-tag">VACUNACIÓN</span><h3>Mantén al día tus vacunas</h3><p>Consulta las recomendaciones oficiales y registra tus fechas de vacunación.</p><button data-go="vacunas" class="feature-link">Ir a vacunación →</button></article></div>
+          <div class="section-heading"><div><p class="eyebrow">CONOCE LA INFLUENZA</p><h2>Información esencial para cuidarte</h2></div><button class="text-button" data-go="aprende">Explorar guía completa →</button></div>
+          <div class="facts-grid">
+            <article class="fact-card fact-mint"><span>🦠</span><div><b>¿Qué la causa?</b><p>Virus de influenza que afectan las vías respiratorias.</p></div></article>
+            <article class="fact-card fact-blue"><span>🤧</span><div><b>¿Cómo se manifiesta?</b><p>Puede iniciar de forma súbita con fiebre, tos, dolor muscular y cansancio.</p></div></article>
+            <article class="fact-card fact-peach"><span>🫁</span><div><b>¿Quiénes requieren mayor cuidado?</b><p>Niños pequeños, gestantes, adultos mayores y personas con enfermedades crónicas.</p></div></article>
+            <article class="fact-card fact-lilac"><span>💉</span><div><b>¿Cómo prevenir complicaciones?</b><p>Vacunación según indicación vigente y medidas de higiene respiratoria.</p></div></article>
+          </div>
+        </section>
+
+        <section class="view" id="view-mi-salud">
+          <div class="page-intro"><p class="eyebrow">TU ESPACIO PERSONAL</p><h1>Mi salud</h1><p>Consulta un resumen de tus registros, identifica qué información está guardada y accede a las acciones disponibles en cada módulo.</p></div>
+          <div class="stats-grid"><article class="stat-card"><span class="stat-icon mint">✚</span><small>Registros de síntomas</small><strong id="statSymptoms">0</strong><em>Registros guardados en este navegador</em></article><article class="stat-card"><span class="stat-icon blue">◷</span><small>Vacunas registradas</small><strong id="statVaccines">0</strong><em>Historial personal de demostración</em></article><article class="stat-card"><span class="stat-icon peach">▧</span><small>Reportes disponibles</small><strong id="statReports">0</strong><em>Resumen de tus registros</em></article></div>
+          <div class="panel"><div class="panel-heading"><div><h2>Actividad reciente</h2><p>Tus últimos registros realizados.</p></div><button class="btn btn-outline btn-small" data-go="reportes">Ver reportes</button></div><div id="recentActivity" class="empty-state"><span>♡</span><b>Aún no tienes actividad</b><p>Cuando registres síntomas o vacunas, aparecerán aquí.</p></div></div>
+          <div class="notice notice-soft"><span class="notice-icon">ⓘ</span><div><strong>Recuerda</strong><p>Esta información se guarda localmente en tu navegador para la demostración. No se envía a un establecimiento de salud.</p></div></div>
+        </section>
+
+        <section class="view" id="view-sintomas">
+          <div class="page-intro"><p class="eyebrow">SEGUIMIENTO COMUNITARIO</p><h1>Registro de síntomas</h1><p>Cuéntanos qué molestias presentas. Tus respuestas generarán una orientación educativa.</p></div>
+          <div class="two-col-layout"><form id="symptomForm" class="panel form-panel"><div class="form-step-title"><span class="step-number">01</span><div><h2>¿Qué síntomas presentas?</h2><p>Marca todos los que correspondan.</p></div></div>
+            <p class="form-help">Selecciona todos los síntomas que presentes. Cuantos más detalles registres, más útil será la orientación por patrones.</p>
+            <div class="symptom-grid">
+              <label class="check-card"><input type="checkbox" name="symptoms" value="Fiebre"><span>🌡️</span><b>Fiebre</b></label>
+              <label class="check-card"><input type="checkbox" name="symptoms" value="Tos"><span>😷</span><b>Tos</b></label>
+              <label class="check-card"><input type="checkbox" name="symptoms" value="Tos seca"><span>🫁</span><b>Tos seca</b></label>
+              <label class="check-card"><input type="checkbox" name="symptoms" value="Tos con flema"><span>💧</span><b>Tos con flema</b></label>
+              <label class="check-card"><input type="checkbox" name="symptoms" value="Dolor de garganta"><span>🗣️</span><b>Dolor de garganta</b></label>
+              <label class="check-card"><input type="checkbox" name="symptoms" value="Congestión nasal"><span>🤧</span><b>Congestión nasal</b></label>
+              <label class="check-card"><input type="checkbox" name="symptoms" value="Secreción nasal"><span>💦</span><b>Secreción nasal</b></label>
+              <label class="check-card"><input type="checkbox" name="symptoms" value="Estornudos"><span>🤧</span><b>Estornudos</b></label>
+              <label class="check-card"><input type="checkbox" name="symptoms" value="Dolor muscular"><span>💪</span><b>Dolor muscular</b></label>
+              <label class="check-card"><input type="checkbox" name="symptoms" value="Dolor de cabeza"><span>🤕</span><b>Dolor de cabeza</b></label>
+              <label class="check-card"><input type="checkbox" name="symptoms" value="Cansancio"><span>🥱</span><b>Cansancio intenso</b></label>
+              <label class="check-card"><input type="checkbox" name="symptoms" value="Escalofríos"><span>🥶</span><b>Escalofríos</b></label>
+              <label class="check-card"><input type="checkbox" name="symptoms" value="Pérdida del olfato o gusto"><span>👃</span><b>Pérdida de olfato o gusto</b></label>
+              <label class="check-card"><input type="checkbox" name="symptoms" value="Náuseas o vómitos"><span>🤢</span><b>Náuseas o vómitos</b></label>
+              <label class="check-card"><input type="checkbox" name="symptoms" value="Diarrea"><span>💧</span><b>Diarrea</b></label>
+              <label class="check-card"><input type="checkbox" name="symptoms" value="Silbidos al respirar"><span>🫁</span><b>Silbidos al respirar</b></label>
+              <label class="check-card"><input type="checkbox" name="symptoms" value="Picazón de ojos o nariz"><span>👁️</span><b>Picazón de ojos o nariz</b></label>
+              <label class="check-card"><input type="checkbox" name="symptoms" value="Ojos llorosos"><span>🥹</span><b>Ojos llorosos</b></label>
+            </div>
+            <div class="form-divider"></div><div class="form-step-title"><span class="step-number">02</span><div><h2>Información adicional</h2><p>Ayúdanos a contextualizar tu registro.</p></div></div>
+            <label class="field-label">¿Cómo comenzaron los síntomas?<select id="symptomOnset"><option value="Gradual">Poco a poco</option><option value="Súbito">De forma repentina</option><option value="No estoy seguro/a">No estoy seguro/a</option></select></label>
+            <label class="field-label">¿Desde cuándo presentas molestias?<select id="symptomDuration" required><option value="">Selecciona una opción</option><option>Desde hoy</option><option>Hace 1 a 2 días</option><option>Hace 3 a 5 días</option><option>Hace más de 5 días</option></select></label>
+            <label class="field-label">¿Has tenido contacto reciente con alguien con síntomas respiratorios?<select id="symptomContact"><option>No lo sé</option><option>Sí</option><option>No</option></select></label>
+            <label class="field-label">Si mediste tu temperatura, ¿cuánto marcó? (opcional)<select id="symptomTemperature"><option value="No medida">No la medí</option><option value="Menos de 38 °C">Menos de 38 °C</option><option value="38 °C o más">38 °C o más</option></select></label>
+            <label class="field-label">Observaciones (opcional)<textarea id="symptomNotes" rows="3" placeholder="Escribe algún detalle que consideres importante..."></textarea></label>
+            <div class="urgent-check"><label><input type="checkbox" id="breathingDifficulty" name="breathingDifficulty"> <span><b>Presento dificultad para respirar</b><small>Marca esta opción si actualmente tienes dificultad respiratoria.</small></span></label></div>
+            <div class="urgent-check"><label><input type="checkbox" id="chestPain" name="chestPain"> <span><b>Tengo dolor o presión persistente en el pecho</b><small>Es un signo de alarma que requiere atención urgente.</small></span></label></div>
+            <div class="urgent-check"><label><input type="checkbox" id="confusion" name="confusion"> <span><b>Presento confusión o dificultad para mantenerme alerta</b><small>Es un signo de alarma.</small></span></label></div>
+            <label class="consent-line"><input type="checkbox" id="symptomConsent" required> Confirmo que deseo guardar este registro de demostración.</label>
+            <button class="btn btn-primary btn-block" type="submit">Guardar registro y ver orientación <span>→</span></button>
+          </form>
+          <aside class="side-info"><div class="info-card"><span class="info-symbol">ⓘ</span><h3>Orientación por patrones</h3><p>El sistema comparará la combinación de síntomas con patrones frecuentes de influenza, COVID-19, resfriado común y rinitis alérgica. El resultado será una orientación de posibilidades, no un diagnóstico.</p></div><div class="emergency-card"><span>♥</span><h3>Signos de alarma</h3><p>Si tienes dificultad para respirar, dolor o presión persistente en el pecho, confusión o un empeoramiento importante, busca atención médica urgente.</p></div></aside></div>
+          <div id="symptomResult" class="panel result-panel hidden" aria-live="polite"></div>
+        </section>
+
+        <section class="view" id="view-vacunas">
+          <div class="page-intro"><p class="eyebrow">PREVENCIÓN Y CUIDADO</p><h1>Mi vacunación</h1><p>Registra el nombre, fecha y establecimiento de aplicación; añade una fecha que quieras recordar y consulta el historial. El recordatorio queda visible en esta página: esta demo no envía notificaciones ni determina por sí sola cuándo te corresponde una dosis.</p></div>
+          <div class="two-col-layout"><form id="vaccineForm" class="panel form-panel"><div class="panel-heading"><div><h2>Registrar una vacuna</h2><p>Completa los datos de tu registro.</p></div><span class="quick-icon blue">◷</span></div><label class="field-label">Nombre de la vacuna<select id="vaccineName" required><option value="">Selecciona una vacuna</option><option>Influenza</option><option>COVID-19</option><option>Otra vacuna</option></select></label><label class="field-label">Fecha de aplicación<input type="date" id="vaccineDate" required></label><label class="field-label">Próxima fecha para recordar (opcional)<input type="date" id="vaccineReminder"></label><label class="field-label">Centro de vacunación (opcional)<input type="text" id="vaccineCenter" placeholder="Nombre del establecimiento"></label><button class="btn btn-primary btn-block" type="submit">Guardar vacuna <span>→</span></button></form><div class="vaccine-tip"><span class="vaccine-illustration">✚</span><p class="eyebrow">INFORMACIÓN IMPORTANTE</p><h2>Vacunarse es una forma de prevención.</h2><p>La vacuna contra influenza se recomienda de acuerdo con las pautas vigentes y los grupos priorizados por el MINSA. La necesidad y fecha de cada dosis dependen de edad, antecedentes y campaña vigente; confirma tu esquema en el establecimiento de salud. El registro de esta web es personal y no valida certificados.</p><a href="https://www.gob.pe/28251" target="_blank" rel="noopener">Información del MINSA ↗</a></div></div>
+          <div class="panel list-panel"><div class="panel-heading"><div><h2>Mi historial de vacunación</h2><p>Registros guardados en este navegador.</p></div><span class="count-badge" id="vaccineCount">0 registros</span></div><div id="vaccineList" class="empty-state"><span>◷</span><b>No hay vacunas registradas</b><p>Utiliza el formulario para agregar tu primer registro.</p></div></div>
+          <div class="notice notice-soft"><span class="notice-icon">ⓘ</span><div><strong>Sobre los recordatorios</strong><p>En esta versión los recordatorios se muestran dentro de la plataforma. No se envían notificaciones automáticas cuando la página está cerrada.</p></div></div>
+        </section>
+
+        <section class="view" id="view-aprende">
+          <div class="page-intro"><p class="eyebrow">EDUCACIÓN SANITARIA</p><h1>Aprende y previene</h1><p>Información sencilla para tomar decisiones responsables sobre tu salud respiratoria.</p></div>
+          <div class="learn-grid">
+            <article class="learn-card"><div class="learn-visual visual-green">✣</div><div class="learn-body"><span class="feature-tag">CONOCE</span><h2>¿Qué es la influenza?</h2><p>Es una infección respiratoria causada por virus de la influenza que puede afectar la nariz, garganta y pulmones.</p><button class="text-button learn-more" data-topic="influenza">Leer más →</button></div></article>
+            <article class="learn-card"><div class="learn-visual visual-blue">♧</div><div class="learn-body"><span class="feature-tag">PREVENCIÓN</span><h2>¿Cómo prevenirla?</h2><p>Adopta hábitos de higiene respiratoria, lavado de manos y ventilación de los espacios.</p><button class="text-button learn-more" data-topic="prevencion">Leer más →</button></div></article>
+            <article class="learn-card"><div class="learn-visual visual-peach">♥</div><div class="learn-body"><span class="feature-tag">PROTECCIÓN</span><h2>Vacunación</h2><p>La vacunación anual es una medida importante para reducir el riesgo de influenza y sus complicaciones.</p><button class="text-button learn-more" data-topic="vacunacion">Leer más →</button></div></article>
+            <article class="learn-card"><div class="learn-visual visual-lilac">ⓘ</div><div class="learn-body"><span class="feature-tag">ORIENTACIÓN</span><h2>Signos de alarma</h2><p>Reconoce cuándo es importante buscar atención médica sin demora.</p><button class="text-button learn-more" data-topic="alarma">Leer más →</button></div></article>
+            <article class="learn-card"><div class="learn-visual visual-coral">🫁</div><div class="learn-body"><span class="feature-tag">CONOCIMIENTO</span><h2>¿Cómo se transmite?</h2><p>Conoce las principales vías de transmisión y cómo reducir la exposición.</p><button class="text-button learn-more" data-topic="transmision">Leer más →</button></div></article>
+            <article class="learn-card"><div class="learn-visual visual-yellow">👨‍👩‍👧‍👦</div><div class="learn-body"><span class="feature-tag">GRUPOS DE RIESGO</span><h2>¿Quiénes necesitan más cuidado?</h2><p>Identifica los grupos que pueden presentar complicaciones.</p><button class="text-button learn-more" data-topic="riesgo">Leer más →</button></div></article>
+            <article class="learn-card"><div class="learn-visual visual-teal">🔎</div><div class="learn-body"><span class="feature-tag">DIFERENCIAS</span><h2>Influenza, COVID-19 y resfriado</h2><p>Los síntomas pueden parecerse; aprende por qué no basta con compararlos.</p><button class="text-button learn-more" data-topic="diferencias">Leer más →</button></div></article>
+          </div>
+          <div class="panel info-panel"><div class="info-panel-icon">📌</div><div><h2>Un dato importante</h2><p>Los síntomas por sí solos no permiten confirmar si se trata de influenza, COVID-19 u otra infección. La evaluación clínica y, cuando corresponda, las pruebas indicadas por el personal de salud ayudan a establecer la causa.</p></div></div>
+          <div class="panel article-detail" id="articleDetail"><div class="empty-state"><span>▤</span><b>Selecciona un tema para aprender más</b><p>Encontrarás recomendaciones educativas revisadas para esta demostración.</p></div></div>
+          <p class="source-note">Fuentes de consulta: <a href="https://www.gob.pe/22318" target="_blank" rel="noopener">MINSA · ¿Qué es la influenza?</a> · <a href="https://www.who.int/es/news-room/fact-sheets/detail/influenza-(seasonal)" target="_blank" rel="noopener">OMS · Gripe estacional</a> · <a href="https://www.dge.gob.pe/portalnuevo/vigilancia-epidemiologica/vigilancia-de-eda-ira-sgb-utveis/" target="_blank" rel="noopener">CDC Perú · Vigilancia de influenza</a> · <a href="https://busquedas.elperuano.pe/dispositivo/NL/2490162-1" target="_blank" rel="noopener">Plan nacional 2026</a>.</p>
+        </section>
+
+        <section class="view" id="view-alertas">
+          <div class="page-intro"><p class="eyebrow">VIGILANCIA COMUNITARIA</p><h1>Alertas epidemiológicas</h1><p>Consulta avisos y recomendaciones de fuentes oficiales. Las tarjetas de ejemplo están identificadas como demostración.</p></div>
+          <div class="alert-banner"><span>⚑</span><div><b>Información oficial y actualizada</b><p>Verifica siempre la fecha y la entidad emisora de cada comunicado.</p></div></div>
+          <div class="info-panel info-panel-blue"><div class="info-panel-icon">📊</div><div><h2>¿Qué es la vigilancia epidemiológica?</h2><p>Es un proceso organizado de recolección, análisis e interpretación de información sobre eventos de salud para orientar acciones de prevención y control. En el Perú, la vigilancia de influenza y otros virus respiratorios tiene procedimientos y fichas establecidos por el CDC Perú.</p><a href="https://www.dge.gob.pe/portalnuevo/vigilancia-epidemiologica/vigilancia-de-eda-ira-sgb-utveis/" target="_blank" rel="noopener">Consultar vigilancia de influenza del CDC Perú ↗</a></div></div>
+          <div id="alertList" class="alert-list"></div>
+          <div class="panel"><div class="panel-heading"><div><h2>Fuentes oficiales</h2><p>Enlaces para consultar información sanitaria.</p></div></div><div class="source-links"><a href="https://www.gob.pe/minsa" target="_blank" rel="noopener">Ministerio de Salud (MINSA) ↗</a><a href="https://www.dge.gob.pe/" target="_blank" rel="noopener">CDC Perú ↗</a><a href="https://diresalalibertad.gob.pe/pages/epidemiologia.html" target="_blank" rel="noopener">GERESA La Libertad · Epidemiología ↗</a></div></div>
+        </section>
+
+        <section class="view" id="view-reportes">
+          <div class="page-intro"><p class="eyebrow">RESUMEN PERSONAL</p><h1>Mis reportes</h1><p>Consulta y descarga un resumen de los registros que realizaste en la demostración.</p></div>
+          <div class="report-actions"><div><h2>Historial de actividad</h2><p>Consulta los registros personales y prepara una ficha epidemiológica de demostración. Nada se transmite a sistemas externos.</p></div><button class="btn btn-primary" id="downloadReport">Descargar resumen <span>↓</span></button></div>
+          <div class="cdc-intro"><div class="cdc-emblem">🏛️</div><div><span class="feature-tag">MÓDULO DE VIGILANCIA · SIMULACIÓN ACADÉMICA</span><h2>Ficha demostrativa para CDC Perú – MINSA</h2><p>Este formulario representa cómo podría organizarse información básica de un evento respiratorio para una demostración. No es una ficha oficial ni reemplaza la notificación que corresponde realizar a través de los procedimientos institucionales.</p></div><span class="simulation-stamp">NO SE ENVÍA</span></div>
+          <form id="epiReportForm" class="panel form-panel epi-form">
+            <div class="form-step-title"><span class="step-number step-blue">01</span><div><h2>Datos generales del evento</h2><p>Utiliza únicamente datos ficticios para probar el módulo.</p></div></div>
+            <div class="form-grid-two">
+              <label class="field-label">Tipo de evento<select id="epiEventType" required><option value="">Selecciona</option><option>Enfermedad tipo influenza (ETI) – ejemplo</option><option>Infección respiratoria aguda grave (IRAG) – ejemplo</option><option>Conglomerado de casos respiratorios – ejemplo</option><option>Otro evento respiratorio inusual – ejemplo</option></select></label>
+              <label class="field-label">Fecha de inicio de síntomas<input id="epiOnset" type="date" required></label>
+              <label class="field-label">Región<select id="epiRegion" required><option value="La Libertad">La Libertad</option><option>Lima</option><option>Loreto</option><option>Piura</option><option>Otra región</option></select></label>
+              <label class="field-label">Provincia / distrito<input id="epiDistrict" maxlength="80" placeholder="Ej. Trujillo" required></label>
+              <label class="field-label">Grupo de edad<select id="epiAge" required><option value="">Selecciona</option><option>Menor de 5 años</option><option>5 a 17 años</option><option>18 a 59 años</option><option>60 años a más</option><option>No especificado</option></select></label>
+              <label class="field-label">Número de personas involucradas<input id="epiCount" type="number" min="1" max="999" value="1" required></label>
+            </div>
+            <div class="form-divider"></div><div class="form-step-title"><span class="step-number step-blue">02</span><div><h2>Características observadas</h2><p>Marca las manifestaciones reportadas en este caso ficticio.</p></div></div>
+            <div class="symptom-grid epi-symptoms">
+              <label class="check-card"><input type="checkbox" name="epiSymptoms" value="Fiebre"><span>🌡️</span><b>Fiebre</b></label>
+              <label class="check-card"><input type="checkbox" name="epiSymptoms" value="Tos"><span>😷</span><b>Tos</b></label>
+              <label class="check-card"><input type="checkbox" name="epiSymptoms" value="Dolor muscular"><span>💪</span><b>Dolor muscular</b></label>
+              <label class="check-card"><input type="checkbox" name="epiSymptoms" value="Dolor de garganta"><span>🗣️</span><b>Dolor de garganta</b></label>
+              <label class="check-card"><input type="checkbox" name="epiSymptoms" value="Dificultad respiratoria"><span>🫁</span><b>Dificultad respiratoria</b></label>
+              <label class="check-card"><input type="checkbox" name="epiSymptoms" value="Malestar general"><span>🤒</span><b>Malestar general</b></label>
+            </div>
+            <div class="form-grid-two">
+              <label class="field-label">¿Requirió hospitalización?<select id="epiHospital" required><option>No se reporta</option><option>Sí – dato ficticio</option><option>No – dato ficticio</option></select></label>
+              <label class="field-label">¿Pertenece a un grupo de riesgo?<select id="epiRisk" required><option>No especificado</option><option>Menor de 5 años</option><option>Gestante</option><option>Adulto mayor</option><option>Enfermedad crónica</option><option>Ninguno referido</option></select></label>
+            </div>
+            <label class="field-label">Observaciones del evento (opcional)<textarea id="epiNotes" rows="3" maxlength="500" placeholder="Describe brevemente el contexto ficticio del evento..."></textarea></label>
+            <label class="consent-line"><input type="checkbox" id="epiDemoConfirm" required> Confirmo que estoy utilizando información ficticia y entiendo que este formulario no realiza una notificación oficial.</label>
+            <button class="btn btn-cdc btn-block" type="submit">Simular envío a CDC Perú <span>→</span></button>
+          </form>
+          <div id="epiConfirmation" class="panel epi-confirmation hidden" aria-live="polite"></div>
+          <div class="panel"><div class="panel-heading"><div><h2>Reportes epidemiológicos de demostración</h2><p>Fichas generadas localmente durante la presentación.</p></div><span class="count-badge" id="epiReportCount">0 reportes</span></div><div id="epiReportList" class="empty-state"><span>📄</span><b>Aún no se generaron fichas</b><p>Completa el formulario para crear un reporte de prueba.</p></div></div>
+          <div class="panel"><div class="panel-heading"><div><h2>Registros de síntomas</h2><p>Historial de tus formularios.</p></div></div><div id="reportSymptoms" class="empty-state"><span>▧</span><b>Aún no hay registros</b><p>Cuando registres síntomas, podrás consultarlos aquí.</p></div></div>
+          <div class="panel"><div class="panel-heading"><div><h2>Vacunación</h2><p>Historial de vacunas registradas.</p></div></div><div id="reportVaccines" class="empty-state"><span>◷</span><b>Aún no hay vacunas registradas</b><p>Agrega tus vacunas desde la sección de vacunación.</p></div></div>
+          <div class="notice"><span class="notice-icon">ⓘ</span><div><strong>Reporte demostrativo</strong><p>El documento descargado resume los datos almacenados localmente. No constituye una historia clínica ni una notificación epidemiológica oficial.</p></div></div>
+        </section>
+
+        <section class="view" id="view-centros">
+          <div class="page-intro"><p class="eyebrow">ATENCIÓN EN SALUD</p><h1>Centros de salud</h1><p>Consulta los canales oficiales para ubicar establecimientos y servicios de vacunación.</p></div>
+          <div class="center-feature"><div class="center-pin">⌖</div><div><h2>Encuentra atención cerca de ti</h2><p>Esta sección dirige a directorios y canales institucionales; no obtiene ubicación GPS ni verifica en tiempo real horarios, cupos o disponibilidad. Confirma dirección, horario y servicio antes de acudir.</p><a class="btn btn-primary" href="https://www.gob.pe/minsa" target="_blank" rel="noopener" id="healthLink">Consultar información oficial ↗</a></div></div>
+          <div class="center-grid"><article class="panel"><span class="quick-icon mint">✚</span><h3>GERESA La Libertad</h3><p>Consulta información regional y comunicados de epidemiología.</p><a href="https://diresalalibertad.gob.pe/pages/epidemiologia.html" target="_blank" rel="noopener">Ir a GERESA ↗</a></article><article class="panel"><span class="quick-icon blue">⌖</span><h3>Directorio de establecimientos</h3><p>Busca información de establecimientos de salud a través de canales oficiales.</p><a href="https://www.gob.pe/minsa" target="_blank" rel="noopener">Consultar MINSA ↗</a></article><article class="panel"><span class="quick-icon peach">◷</span><h3>Vacunación</h3><p>Consulta campañas y puntos de vacunación disponibles.</p><a href="https://www.gob.pe/28251" target="_blank" rel="noopener">Información sobre influenza ↗</a></article></div>
+        </section>
+
+
+        <section class="view" id="view-campanas">
+          <div class="page-intro"><p class="eyebrow">EDUCACIÓN Y ACCIÓN COMUNITARIA</p><h1>📢 Campañas preventivas</h1><p>Actividades demostrativas para promover la prevención de influenza y otras infecciones respiratorias.</p></div>
+          <div class="campaign-grid">
+            <article class="campaign-card campaign-green"><span>💉</span><small>VACUNACIÓN</small><h2>Protejamos a quienes más lo necesitan</h2><p>Difusión de información sobre vacunación contra influenza para grupos priorizados. Consulta siempre el esquema vigente en tu establecimiento de salud.</p><button class="btn btn-primary" data-go="vacunas">Revisar mis vacunas</button></article>
+            <article class="campaign-card campaign-blue"><span>🧼</span><small>HIGIENE</small><h2>Manos limpias, comunidad protegida</h2><p>Promoción del lavado de manos, higiene respiratoria y ventilación de ambientes en hogares y espacios compartidos.</p><button class="btn btn-outline" data-go="aprende">Ver recomendaciones</button></article>
+            <article class="campaign-card campaign-peach"><span>🏫</span><small>ENTORNOS EDUCATIVOS</small><h2>Escuelas que respiran salud</h2><p>Material para estudiantes, docentes y familias: reconocer síntomas, prevenir contagios y saber cuándo buscar atención.</p><button class="btn btn-outline" data-go="comunidad">Participar</button></article>
+          </div>
+          <div class="panel"><div class="panel-heading"><div><h2>Calendario de actividades (demo)</h2><p>Fechas y actividades ficticias para la presentación académica; no representan campañas convocadas por GERESA, MINSA o municipalidades.</p></div></div><div id="campaignList" class="record-list"></div></div>
+        </section>
+        <section class="view" id="view-comunidad">
+          <div class="page-intro"><p class="eyebrow">PARTICIPACIÓN COMUNITARIA</p><h1>👥 Comunidad Respira Saludable</h1><p>Un espacio para conectar educación sanitaria, instituciones y familias.</p></div>
+          <div class="about-grid"><article class="panel"><span class="quick-icon mint">🏫</span><h2>Instituciones educativas</h2><p>Charlas, infografías y actividades para estudiantes, docentes y padres de familia.</p></article><article class="panel"><span class="quick-icon blue">🏛️</span><h2>Municipalidades</h2><p>Colaboración para difundir campañas preventivas y actividades comunitarias.</p></article><article class="panel"><span class="quick-icon peach">🤝</span><h2>Organizaciones comunitarias</h2><p>Apoyo para compartir materiales y promover hábitos saludables en la comunidad.</p></article></div>
+          <div class="panel"><h2>Canales de comunicación</h2><p>En una implementación pública, estos canales compartirían contenidos educativos y enlaces a la plataforma.</p><div class="social-links"><a href="https://www.facebook.com/" target="_blank" rel="noopener">📘 Facebook ↗</a><a href="https://www.instagram.com/" target="_blank" rel="noopener">📸 Instagram ↗</a><a href="https://www.tiktok.com/" target="_blank" rel="noopener">🎵 TikTok ↗</a></div><div class="qr-demo"><div class="qr-pattern" aria-label="Código QR ilustrativo">▦ ▣ ▦<br>▣ ▦ ▣<br>▦ ▣ ▦</div><div><b>Acceso mediante código QR</b><p>Este dibujo es solo ilustrativo y no puede escanearse. Cuando exista una dirección web pública se podrá generar un código QR real.</p><button class="btn btn-outline btn-small" id="copyDemoUrl">Copiar enlace local</button></div></div></div>
+        </section>
+        <section class="view" id="view-encuestas">
+          <div class="page-intro"><p class="eyebrow">MEJORA CONTINUA</p><h1>⭐ Encuestas y sugerencias</h1><p>Tu opinión ayuda a evaluar la experiencia de uso de Respira Saludable.</p></div>
+          <form id="feedbackForm" class="panel form-panel"><h2>Cuéntanos tu experiencia</h2><label class="field-label">¿Cómo calificas la plataforma?<select id="feedbackRating" required><option value="">Selecciona una calificación</option><option>5 - Excelente</option><option>4 - Muy buena</option><option>3 - Buena</option><option>2 - Puede mejorar</option><option>1 - Necesita mejorar</option></select></label><label class="field-label">¿Qué sección te resultó más útil?<select id="feedbackSection"><option>Registro de síntomas</option><option>Vacunación</option><option>Centro educativo</option><option>Alertas epidemiológicas</option><option>Reportes</option><option>Campañas y comunidad</option></select></label><label class="field-label">Comentarios o sugerencias<textarea id="feedbackComment" rows="4" maxlength="500" placeholder="Escribe tu opinión (sin datos personales ni información clínica)..."></textarea></label><button class="btn btn-primary" type="submit">Enviar opinión de demostración</button></form>
+          <div class="panel"><div class="panel-heading"><div><h2>Opiniones registradas</h2><p>Las respuestas se guardan en este navegador y sirven para evaluar la demostración; no se remiten al equipo del proyecto.</p></div><span class="count-badge" id="feedbackCount">0 opiniones</span></div><div id="feedbackList" class="record-list"></div></div>
+        </section>
+        <section class="view" id="view-admin">
+          <div class="page-intro"><p class="eyebrow">GESTIÓN INTERNA · MODO DEMOSTRACIÓN</p><h1>⚙️ Panel administrativo</h1><p>Vista demostrativa para gestionar alertas locales y consultar indicadores de los registros de este navegador. No existe autenticación, control de roles, publicación en servidor ni administración multiusuario.</p></div>
+          <div class="stats-grid admin-stats"><article class="stat-card"><span class="stat-icon mint">👤</span><small>Perfil de prueba</small><strong id="adminProfile">1</strong><em>Cuenta local activa</em></article><article class="stat-card"><span class="stat-icon blue">📄</span><small>Fichas epidemiológicas</small><strong id="adminEpi">0</strong><em>Reportes simulados</em></article><article class="stat-card"><span class="stat-icon peach">⭐</span><small>Opiniones recibidas</small><strong id="adminFeedback">0</strong><em>Encuestas locales</em></article></div>
+          <div class="two-col-layout"><form id="adminAlertForm" class="panel form-panel"><h2>📣 Publicar alerta demostrativa</h2><label class="field-label">Título<input id="adminAlertTitle" required maxlength="100" placeholder="Ej. Recomendaciones de temporada"></label><label class="field-label">Nivel<select id="adminAlertLevel"><option>Información</option><option>Recomendación</option><option>Alerta</option></select></label><label class="field-label">Contenido<textarea id="adminAlertBody" required rows="4" maxlength="500" placeholder="Escribe un aviso educativo..."></textarea></label><button class="btn btn-primary" type="submit">Publicar en alertas</button></form>
+          <div class="panel"><h2>Gestión de contenidos y recursos</h2><p>El contenido educativo está predefinido en esta versión. Este panel permite publicar alertas locales, pero todavía no editar artículos, administrar usuarios ni publicar contenido en un servidor.</p><button class="btn btn-outline btn-block" data-go="aprende">Revisar centro educativo</button><button class="btn btn-outline btn-block" data-go="campanas">Gestionar campañas (vista)</button><button class="btn btn-outline btn-block" data-go="reportes">Revisar fichas epidemiológicas</button></div></div>
+          <div class="panel"><div class="panel-heading"><div><h2>Alertas publicadas localmente</h2><p>Solo visibles en esta demostración.</p></div></div><div id="adminAlertList" class="record-list"></div></div>
+          <div class="panel"><h2>Resumen de vigilancia comunitaria (datos de prueba)</h2><p>Conteos descriptivos de los formularios locales. No representan incidencia, prevalencia ni situación epidemiológica real.</p><div id="adminSummary" class="admin-summary"></div></div>
+        </section>
+
+        <section class="view" id="view-nosotros">
+          <div class="page-intro"><p class="eyebrow">CONÓCENOS</p><h1>Sobre Respira Saludable</h1><p>Tecnología y educación sanitaria al servicio de la prevención comunitaria.</p></div>
+          <div class="about-hero"><span class="about-mark">＋</span><h2>Prevenir también es cuidar.</h2><p>Respira Saludable es un emprendimiento que propone una plataforma digital para facilitar el acceso a información confiable sobre influenza, promover prácticas preventivas y fortalecer la vigilancia comunitaria.</p></div>
+          <div class="about-grid"><article class="panel"><span class="quick-icon mint">◎</span><h2>Nuestra misión</h2><p>Acercar educación sanitaria y herramientas digitales sencillas que ayuden a la población a prevenir enfermedades respiratorias y reconocer cuándo buscar atención.</p></article><article class="panel"><span class="quick-icon blue">✦</span><h2>Nuestra visión</h2><p>Contribuir a comunidades mejor informadas y comprometidas con la prevención y el cuidado de la salud respiratoria.</p></article><article class="panel"><span class="quick-icon peach">♡</span><h2>Nuestra propuesta de valor</h2><p>Integrar registro voluntario de síntomas, educación sanitaria, recordatorios de vacunación y alertas basadas en fuentes oficiales.</p></article></div>
+          <div class="panel"><h2>Enfoque del proyecto</h2><p>El emprendimiento está dirigido principalmente a padres de familia, cuidadores de niños, adultos mayores y personas con enfermedades crónicas. También busca colaborar con instituciones educativas, municipalidades y organizaciones comunitarias.</p><p class="muted">Proyecto académico de demostración · Trujillo, Perú · 2026.</p></div>
+        </section>
+
+        <section class="view" id="view-privacidad">
+          <div class="page-intro"><p class="eyebrow">TRANSPARENCIA Y CONFIANZA</p><h1>Privacidad y seguridad</h1><p>Conoce cómo funciona el manejo de datos en esta versión demostrativa.</p></div>
+          <div class="panel privacy-panel"><div class="privacy-row"><span>01</span><div><h2>Uso demostrativo</h2><p>Esta versión es un prototipo académico. No está conectada a sistemas del MINSA, GERESA, DIRESA o DIRIS.</p></div></div><div class="privacy-row"><span>02</span><div><h2>Almacenamiento local</h2><p>Los registros se guardan en el almacenamiento local del navegador que estás utilizando. No se envían a un servidor.</p></div></div><div class="privacy-row"><span>03</span><div><h2>Datos de prueba</h2><p>Utiliza información ficticia. No ingreses DNI, datos clínicos reales ni información sensible de otras personas.</p></div></div><div class="privacy-row"><span>04</span><div><h2>Eliminar datos</h2><p>Puedes borrar todos los registros de demostración de este navegador con el siguiente botón.</p><button class="btn btn-danger btn-small" id="clearData">Eliminar datos de demostración</button></div></div><div class="privacy-row"><span>05</span><div><h2>Sin diagnóstico médico</h2><p>La plataforma brinda información educativa y no diagnostica, prescribe tratamientos ni reemplaza la atención de profesionales de salud.</p></div></div></div>
+        </section>
+
+        <section class="view" id="view-perfil">
+          <div class="page-intro"><p class="eyebrow">TU CUENTA</p><h1>Mi perfil</h1><p>Personaliza los datos de tu cuenta de demostración.</p></div>
+          <form id="profileForm" class="panel profile-form"><div class="profile-avatar">U</div><label class="field-label">Nombre para mostrar<input id="profileName" type="text" maxlength="60" placeholder="Ej. Usuario de prueba" required></label><label class="field-label">Correo electrónico de demostración<input id="profileEmail" type="email" placeholder="usuario@ejemplo.com"></label><label class="field-label">Distrito o localidad<input id="profileDistrict" type="text" placeholder="Ej. Trujillo"></label><button class="btn btn-primary" type="submit">Guardar perfil</button></form>
+        </section>
+      </div>
+      <footer class="footer"><span>© 2026 Respira Saludable</span><span>Un proyecto de educación y prevención en salud</span></footer>
+    </main>
+  </div>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <div class="modal-backdrop hidden" id="accountModal"><div class="modal account-modal"><button class="modal-close" id="closeAccount" aria-label="Cerrar">×</button><span class="modal-icon">♙</span><p class="eyebrow">CUENTA DE DEMOSTRACIÓN</p><h2 id="accountTitle">Crear mi cuenta</h2><p>Completa estos datos ficticios para personalizar tu experiencia. No se crea una cuenta real ni se envían datos a un servidor.</p><form id="accountForm"><label class="field-label">Nombre completo<input id="accountName" required maxlength="60" placeholder="Tu nombre"></label><label class="field-label">Correo electrónico<input id="accountEmail" type="email" required placeholder="correo@ejemplo.com"></label><label class="field-label">Contraseña de prueba<input id="accountPassword" type="password" required minlength="4" placeholder="Mínimo 4 caracteres"></label><button class="btn btn-primary btn-block" type="submit">Crear cuenta de prueba</button></form><button class="text-button" id="switchAccount">Ya tengo una cuenta de demostración</button></div></div>
+  <div class="modal-backdrop hidden" id="welcomeModal"><div class="modal"><button class="modal-close" id="closeWelcome" aria-label="Cerrar">×</button><span class="modal-icon">＋</span><p class="eyebrow">BIENVENIDO/A</p><h2>Tu espacio de salud empieza aquí</h2><p>Esta es una demostración académica. Puedes explorar las secciones y probar sus funciones con datos ficticios.</p><button class="btn btn-primary btn-block" id="startDemo">Comenzar</button></div></div>
+  <script src="assets/js/app.js"></script>
+</body>
+</html>
